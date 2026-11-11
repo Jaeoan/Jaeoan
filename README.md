@@ -8,8 +8,8 @@
 ## 👨‍💻 About Me
 
 - 🎓 **충북대학교 정보통신공학부** 재학 `(2022~)`
-- 🔬 **[BNLAB](https://app.rndcircle.io/lab/4462764e-5ca3-43a0-9158-37be6b4ef202)** 학부연구생 `(2026.9~)`
-- 💻 **충북대학교 구름톤 유니브** 프론트엔드 운영진 `(2025~)`
+- 🔬 **[BNLAB](https://app.rndcircle.io/lab/4462764e-5ca3-43a0-9158-37be6b4ef202)**  `(2026.9~)`
+- 💻 **충북대학교 구름톤 유니브** 프론트엔드  `(2025~)`
 - 🦁 **충북대학교 멋쟁이사자처럼** 프론트엔드 운영진 `(2026~)`
 
 ## 🏅 Awards
@@ -71,12 +71,6 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Jaeoan&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&langs_count=8)
 ![Streak](https://streak-stats.demolab.com/?user=Jaeoan&theme=radical&hide_border=true&background=0d1117)
 
-## 🚀 Experience
-
-| 성과 | 프로젝트 | 역할 |
-|---|---|---|
-| 🥉 **3위** `상금 50만원` | [아이봄](#) — 어린이 통학로 위험도 등급화 지도<br>공공데이터 활용 경진대회 `2026` | 기획 · 백엔드 |
-| 🏆 **최우수상** | [GapZero](https://github.com/9oormthonUNIV-HOSEO-AISW-HACKATHON/2025_AISW_HOSEOTHON_TEAM_07_FE)<br>호서대학교 AI·SW 해커톤 `2025` | 프론트엔드 |
 
 ## 🟢 Currently in Service
 
