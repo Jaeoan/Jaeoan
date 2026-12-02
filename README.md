@@ -29,9 +29,7 @@
 |---|---|---|
 | 🏆 **최우수상** | 호서대학교 AI·SW 해커톤<br>주최 호서대학교 중심사업단 | [GapZero](https://github.com/9oormthonUNIV-HOSEO-AISW-HACKATHON/2025_AISW_HOSEOTHON_TEAM_07_FE) |
 
-### 🔥 진행 중
 
-- **멋쟁이사자처럼 해커톤** 주최·운영 준비 중 — 충북대학교 프론트엔드 운영진
 
 ## 🛠️ Tech Stack
 
